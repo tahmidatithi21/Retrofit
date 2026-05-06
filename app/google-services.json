@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "471114915852",
+    "project_id": "retrofitmvvm-841b3",
+    "storage_bucket": "retrofitmvvm-841b3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:471114915852:android:cfdd3d3dbbecb3418f8e29",
+        "android_client_info": {
+          "package_name": "com.example.retrofitmvvm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxpaQ6vVj2zZB0Ze_yVeqeHZjpp72RNUk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
